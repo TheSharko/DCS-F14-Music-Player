@@ -10,3 +10,7 @@ Finally, add the following to your DCS Export.lua, below all other lines.
 
 `local ok, err = pcall(function() dofile(require('lfs').writedir()..[[Scripts\iPodExport.lua]]) end)
 if not ok then log.write("IPOD", log.ERROR, tostring(err)) end`
+
+iPod is a trademark of Apple Inc. This is an unofficial, free fan mod. It is not affiliated with, endorsed by or sponsored by Apple Inc., Heatblur, or Eagle Dynamics.
+
+Have fun larping and flying!
