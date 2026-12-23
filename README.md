@@ -2,6 +2,7 @@
 A plugin-based iPod replica inside your F-14's cockpit to control music.
 
 Installation:
+Download the latest release on the right hand side. Do NOT download the source code, as this contains unnecessary files which are not particularly formatted for your DCS intallation.
 Install the iPod core files to Saved Games\DCS\Mods\tech. If there is no folder for mods or tech, simply create one with the same name.
 Then, add the iPodExport.lua to Saved Games\DCS\Scripts.
 
